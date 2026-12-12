@@ -1,0 +1,89 @@
+# ---- Build output ----
+build/
+build-*/
+cmake-build-*/
+out/
+bin/
+Debug/
+Release/
+
+# ---- CMake ----
+CMakeCache.txt
+CMakeFiles/
+CMakeUserPresets.json
+cmake_install.cmake
+CTestTestfile.cmake
+Testing/
+install_manifest.txt
+_deps/
+
+# ---- Ninja / Make ----
+.ninja_deps
+.ninja_log
+build.ninja
+Makefile
+
+# ---- clangd / compile database (generated, symlinked from build/) ----
+compile_commands.json
+.cache/
+.clangd/
+
+# ---- Compiled objects and binaries ----
+*.o
+*.obj
+*.ko
+*.elf
+*.hex
+*.bin
+*.map
+*.lst
+*.a
+*.lib
+*.so
+*.so.*
+*.dylib
+*.dll
+*.exe
+*.out
+*.app
+*.dSYM/
+
+# ---- Precompiled headers / dependency files ----
+*.gch
+*.pch
+*.d
+
+# ---- Debug / profiling / coverage ----
+*.gcda
+*.gcno
+*.gcov
+*.profraw
+*.profdata
+core
+core.*
+vgcore.*
+
+# ---- Secrets: API keys, tokens, credentials ----
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+secrets.*
+credentials.json
+*_credentials.json
+service-account*.json
+*.secret
+
+# ---- Editors / OS ----
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+.idea/
+*.swp
+*~
+.DS_Store
